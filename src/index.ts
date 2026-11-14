@@ -118,8 +118,7 @@ export const compareVersion = (version: string, baseVersion: string): boolean =>
 	const [major, minor = 0, patch = 0] = parseVersion(version),
 		[baseMajor, baseMinor = 0, basePatch = 0] = parseVersion(baseVersion);
 	return major > baseMajor
-		|| major === baseMajor && minor > baseMinor
-		|| major === baseMajor && minor === baseMinor && patch >= basePatch;
+		|| major === baseMajor && (minor > baseMinor || minor === baseMinor && patch >= basePatch);
 };
 
 /**

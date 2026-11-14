@@ -1,6 +1,6 @@
 {
 	"name": "@bhsd/browser",
-	"version": "2.3.1",
+	"version": "2.4.0",
 	"homepage": "https://github.com/bhsd-harry/browser#readme",
 	"bugs": {
 		"url": "https://github.com/bhsd-harry/browser/issues"
@@ -10,6 +10,9 @@
 	"files": [
 		"/dist/"
 	],
+	"bin": {
+		"mySize": "./size.sh"
+	},
 	"main": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"exports": {
@@ -28,15 +31,15 @@
 		"test": "echo 'This package has no tests.'"
 	},
 	"dependencies": {
-		"@bhsd/common": "^4.1.1"
+		"@bhsd/common": "^4.2.0"
 	},
 	"devDependencies": {
-		"@bhsd/code-standard": "^5.1.0",
-		"@oxlint/migrate": "^1.90.0",
+		"@bhsd/code-standard": "^5.2.0",
+		"@oxlint/migrate": "^1.95.0",
 		"esbuild": "^0.28.2",
-		"eslint": "^10.14.0",
-		"oxlint": "^1.90.0",
+		"eslint": "^10.16.0",
+		"oxlint": "^1.95.0",
 		"typescript": "^6.0.3",
-		"wikiparser-node": "^2.1.0"
+		"wikiparser-node": "^2.2.1"
 	}
 }
